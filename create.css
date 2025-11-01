@@ -1,0 +1,85 @@
+body {
+    display: flex;
+    height: 100vh;
+    background-color: #EBEFF2;
+    font-family: "Inter", sans-serif;     
+    justify-content: center;
+    align-items: center;  
+}
+
+.form-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    background-color: #FFF;
+    width: 500px;
+    height: 650px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+input, select, textarea {
+    width: 80%;
+    border: 1px solid #1E69B3;
+    border-radius: 5px;
+    font-family: "Inter", sans-serif; 
+    background-color: #F5F5F5;
+    font-size: 14px;
+}
+
+input {  
+    height: 30px;   
+}
+
+select {
+    height: 32px;
+}
+
+textarea {
+    height: 80px; 
+    resize: none;
+}
+
+label {
+    width: 80%;
+    text-align: left;
+    margin-top: 20px;
+    font-family: "Inter", sans-serif; 
+    font-weight: 500;
+    font-size: 16px;
+    color: #000;
+    margin-bottom: 5px;
+}
+
+h1 {
+    font-style: italic; 
+    color: #1E69B3;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #0080FF; 
+    outline: none;        
+    background-color: #f0f8ff;
+}
+
+.addEdit-btn {
+    width: 100px;
+    height: 35px;
+    background-color: #1E69B3;
+    color: #FFF;
+    border: none;
+    font-family: "Inter", sans-serif; 
+    font-weight: 500;
+    border-radius: 5px;
+    margin-top: 35px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.addEdit-btn:hover {
+    background-color: #0080FF;
+    color: #FFF;
+}

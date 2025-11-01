@@ -1,0 +1,150 @@
+html {
+    margin: 1.5em;
+}
+
+body {
+    background-color: #EBEFF2;
+    font-family: "Inter", sans-serif;        
+}
+
+h1 {
+    display: flex;
+    font-style: italic;
+    color: #1E69B3;
+    justify-content: center;
+    margin-bottom: 3rem;
+    font-weight: 800;
+    font-size: 60px;
+} 
+
+h2 {
+    margin-bottom: 5px;
+}
+
+#directed-by {
+    margin: 0;
+    margin-bottom: 30px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+p {
+    color: #525252;
+}
+
+.movie-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.movie-card {
+    background-color: #fff;
+    padding: 1.3rem;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}   
+
+.movie-card p.descript {
+    overflow: hidden;
+    text-overflow: ellipsis; 
+    display: -webkit-box; 
+    -webkit-box-orient: vertical; 
+    -webkit-line-clamp: 5;
+}
+
+.film-img {
+    background-image: url(movieImg.png);
+    height: 150px;
+    background-repeat: cover;
+    background-size: cover;
+    border-radius: 5px;
+    margin: 0 auto; 
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;    
+}
+
+.film-tag {
+    display: flex;
+    background-color: #f0f8ff;
+    color: #1E69B3;
+    margin-right:0.7rem;
+    align-items: center;
+    justify-content: center;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 15px;
+}
+
+.film-icon {
+    width: 30px;
+    height: 30px;
+    margin-right: 15px;
+}
+
+.icon {
+    width: 16px;
+    height: 16px;
+    margin-right: 5px;
+}
+
+.btn-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: right;
+    gap: 20px;
+    margin-top: 2rem;
+}
+
+.btn {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center ;
+    padding: 5px 8px 5px;
+    background-color: #000;
+    color: #FFF;
+    border-radius: 5px;
+    font-size: 12px;
+    text-decoration: none;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.edit-btn:hover {
+    background-color: #79C76F;
+    color:#FFF;
+}
+
+.delete-btn:hover {
+    background-color: #FF4D4D;
+    color:#FFF;
+}
+
+.add-btn {
+    display: flex;;
+    align-items: center;
+    position: fixed;
+    justify-content: center;
+    text-decoration: none;
+    background-color: #1E69B3;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px; 
+    bottom: 30px;    
+    right: 30px; 
+    font-weight: 900;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.add-btn:hover {
+    background-color: #0080FF;
+    color: #FFF;
+}
+.add-icon {
+    width: 30px;
+    height: 30px;
+    color: #FFF;
+}
+
