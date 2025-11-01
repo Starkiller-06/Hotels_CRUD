@@ -54,7 +54,7 @@ p {
 }
 
 .film-img {
-    background-image: url(movieImg.png);
+    background-image: url(../assets/movieImg.png);
     height: 150px;
     background-repeat: cover;
     background-size: cover;
